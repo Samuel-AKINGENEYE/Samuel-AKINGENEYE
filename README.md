@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=Samuel%20AKINGENEYE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Kigali%2C%20Rwanda&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=200&section=header&text=Samuel%20AKINGENEYE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Junior%20Software%20Engineer%20%7C%20Kigali%2C%20Rwanda&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -15,7 +15,7 @@
 I'm a self-taught software engineer from Rwanda who builds tools that create real impact. I completed freeCodeCamp's full-stack programme and the ALX Africa Pathway, and I've since shipped production applications used by real users — from an AI-powered English tutor to a civic engagement platform.
 
 - **Location:** Kigali, Rwanda
-- **Portfolio:** [samuelak.netlify.app](https://samuelak.netlify.app/)
+- **Portfolio:** [as-portfolio-livid-one.vercel.app](https://as-portfolio-livid-one.vercel.app/)
 - **Email:** freshtalent491@gmail.com
 - **Available for:** Freelance, full-time, and open-source work
 
@@ -100,7 +100,7 @@ I'm a self-taught software engineer from Rwanda who builds tools that create rea
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://samuelak.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://as-portfolio-livid-one.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/samuel-akingeneye)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Samuel-AKINGENEYE)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:freshtalent491@gmail.com)
