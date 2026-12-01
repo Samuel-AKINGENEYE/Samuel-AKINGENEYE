@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm a self-taught software engineer from Rwanda who builds tools that create real impact. I completed freeCodeCamp's full-stack programme and the ALX Africa Pathway, and I've since shipped production applications used by real users — from an AI-powered English tutor to a civic engagement platform.
+I'm a Software engineer from Rwanda who builds tools that create real impact. I completed freeCodeCamp's full-stack programme and the ALX Africa Pathway, and I've since shipped production applications used by real users — from an AI-powered English tutor to a civic engagement platform.
 
 - **Location:** Kigali, Rwanda
 - **Portfolio:** [as-portfolio-livid-one.vercel.app](https://as-portfolio-livid-one.vercel.app/)
@@ -49,7 +49,6 @@ I'm a self-taught software engineer from Rwanda who builds tools that create rea
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 ---
 
@@ -57,7 +56,7 @@ I'm a self-taught software engineer from Rwanda who builds tools that create rea
 
 | Project | Description | Stack | Live |
 |--------|-------------|-------|------|
-| **SpeakSmart** | AI-powered platform for learning English with voice chat | React, Node.js, AI | [↗](https://speak-smart-rouge.vercel.app/) |
+| **Tyaza Ubwenge** | A platform for learning that teaches different skills including both academic and other skills | React, Node.js, AI | [↗](https://tyaza-ubwenge.vercel.app/) |
 | **Smart Citizen Request** | Citizens report local issues to government digitally | MERN Stack | [↗](https://smart-citizen-service-request-syste.vercel.app/) |
 | **Doctor Appointment** | Online booking system for medical appointments | MERN Stack | [↗](https://doctor-appointment-booking-system-w.vercel.app/) |
 | **Fresh Talent Store** | E-commerce platform for talent & digital products | MERN Stack | [↗](https://fresh-talent-store.vercel.app/) |
